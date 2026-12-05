@@ -1,5 +1,7 @@
 # OpenCoven Desktop Use
 
+<img src="https://raw.githubusercontent.com/OpenCoven/.github/93d44fab673718401cf8374d1a579813c163db1b/profile/assets/readme-kit/runtime.svg" width="100%" alt="" />
+
 `coven-desktop-use` is a tiny external desktop-use adapter for OpenClaw and
 OpenCoven surfaces.
 
